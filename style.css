@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root {
+  --main-color: #ff5733;
+}
+
+html,
+body,
+* {
+  font-family: "Kanit", sans-serif;
+}
+
+.my-nav {
+  background-color: #000000;
+  min-height: 80px;
+  font-size: 18px;
+}
+
+.navbar-brand {
+  font-weight: 800;
+  font-size: 2.5em;
+  letter-spacing: 3px;
+}
+
+.title {
+  font-size: 4em;
+  font-weight: 800;
+  letter-spacing: 5px;
+  color: var(--main-color);
+}
+.subtitle {
+  font-size: 2em;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: var(--main-color);
+  line-height: 1;
+}
+
+.description {
+  font-size: 1.3em;
+  font-weight: 100;
+  letter-spacing: 2px;
+  color: white;
+}
+
+.subdescription {
+  font-size: 1em;
+  font-weight: 100;
+  letter-spacing: 2px;
+  color: black;
+}
+
+.mybg {
+  background-image: url("assets/bggunung.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 500px;
+}
