@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -11,6 +11,10 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -18,161 +22,205 @@
       rel="stylesheet"
     />
     <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
-  />
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
   </head>
   <body>
     <!-- Navigation Bar start -->
-    <nav class="navbar navbar-expand-lg navbar-dark my-nav sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top my-nav">
       <div class="container">
-        <a class="navbar-brand" href="#">TOKOKU</a>
+        <a class="navbar-brand fw-bold" href="#">WARUNGKU</a>
+
         <button
-          class="navbar-toggler"
+          class="navbar-toggler border-0"
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
+
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <ul class="navbar-nav ms-auto gap-lg-3">
             <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="#product">Products</a>
+              <a class="nav-link" href="#product">Products</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="#support">Support</a>
+              <a class="nav-link" href="#support">Support</a>
             </li>
           </ul>
         </div>
       </div>
     </nav>
+
     <!-- Navigation Bar end -->
-    <!-- intro start -->
-    <div class="mybg d-flex align-items-center">
+
+    <!-- Intro start -->
+    <section class="hero">
       <div class="container">
-        <div class="col-6">
-          <h1 class="title animate__animated animate__lightSpeedInLeft">Welcome to TOKOKU</h1>
-          <p class="description animate__animated animate__lightSpeedInRight">
-            Kami menyediakan berbagai macam kebutuhanmu dengan harga yang
-            terjangkau dan kualitas terbaik. Jelajahi koleksi produk kami dan
-            temukan penawaran menarik setiap harinya.
+        <div class="hero-content">
+          <h1 class="hero-title">Welcome to WARUNGKU</h1>
+          <p class="hero-desc">
+            Kami menyediakan aneka makanan rumahan seperti oreg, peyek, dan
+            camilan lainnya dengan cita rasa khas dan harga terjangkau. Cocok
+            untuk teman makan setiap hari.
           </p>
         </div>
       </div>
-    </div>
-    <!-- intro end -->
+    </section>
+    <!-- Intro end -->
 
     <!-- content support start -->
     <div class="my-4 text-center" id="product">
-      <h1 class="animate__animated animate__lightSpeedInRight">TOKOKU BEST in the World</h1>
-      <div class="title animate__animated animate__lightSpeedInLeft">Proudly serving customers</div>
-      <p class="description text-dark animate__animated animate__lightSpeedInRight">
+      <h1 class="animate__animated animate__lightSpeedInRight">
+        WARUNGKU BEST in the World
+      </h1>
+      <div class="title animate__animated animate__lightSpeedInLeft">
+        Proudly serving customers
+      </div>
+      <p
+        class="description text-dark animate__animated animate__lightSpeedInRight"
+      >
         Proving excellence in every transaction
       </p>
     </div>
     <!-- content support end -->
 
-    <!--content products start-->
-    <div class="container mt-4">
-      <div class="row text-center">
-        <div class="col">
-          <img
-            src="assets/produk1.jpg"
-            alt="produk 1"
-            height="100"
-            width="100"
-          />
-          <h1 class="subtitle">Peyek Rebon</h1>
-          <p class="subdescription">Peyek memakai rebon</p>
-        </div>
-        <div class="col">
-          <img
-            src="assets/produk2.jpg"
-            alt="produk2"
-            height="100"
-            width="100"
-          />
-          <h1 class="subtitle">Oreg</h1>
-          <p class="subdescription">Oreg kering dan Ikan Teri</p>
-        </div>
-        <div class="col">
-          <img
-            src="assets/produk3.jpg"
-            alt="produk3"
-            height="100"
-            width="100"
-          />
-          <h1 class="subtitle">Peyek kacang</h1>
-          <p class="subdescription">Peyek dengan kacang</p>
-        </div>
-        <div class="col">
-          <img
-            src="assets/produk4.jpg"
-            alt="produk4"
-            height="100"
-            width="100"
-          />
-          <h1 class="subtitle">Mie</h1>
-          <p class="subdescription">Mie dengan sayuran dan Bakso</p>
-        </div>
-      </div>
-    </div>
-    <!--content products end-->
+    <!-- Products start -->
+    <section id="product" class="products py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3">
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="assets/produk1.jpg"
+                  alt="Peyek Rebon"
+                  loading="lazy"
+                  class="product-img"
+                />
+              </div>
 
-    <!-- content Start -->
-    <div class="bg-dark d-flex align-items-center" id="support">
-      <div class="container mt-4">
-        <div class="row">
-          <div class="text-center mb-3">
-            <img
-            src="assets/bggunung.jpg"
-            class="img-fluid"
-            alt="..."
-          />
+              <h3 class="product-title">Peyek Rebon</h3>
+              <p class="product-desc">Peyek memakai rebon</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="assets/produk2.jpg"
+                  alt="Oreg"
+                  loading="lazy"
+                  class="product-img"
+                />
+              </div>
+              <h3 class="product-title">Oreg</h3>
+              <p class="product-desc">Oreg kering dan ikan teri</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="assets/produk3.jpg"
+                  alt="Peyek Kacang"
+                  loading="lazy"
+                  class="product-img"
+                />
+              </div>
+              <h3 class="product-title">Peyek Kacang</h3>
+              <p class="product-desc">Peyek dengan kacang</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="assets/produk4.jpg"
+                  alt="Mie"
+                  loading="lazy"
+                  class="product-img"
+                />
+              </div>
+              <h3 class="product-title">Mie</h3>
+              <p class="product-desc">Mie dengan sayuran dan bakso</p>
+            </div>
           </div>
         </div>
-        <div class="text-center">
-          <h1 class="title">
-            Thank You for Visiting Our Store!</h1>
-          <p class="description text-white">
-            We appreciate your time and interest in our products. Feel free to
-            contact us if you have any questions or need further assistance.
-            We look forward to serving you again soon!</p>
-        </div>
       </div>
-    </div>
-    <!-- content end -->
+    </section>
+    <!-- Products end -->
 
-    <!-- footer start -->
-     <div class="container my-4 px-4">
-      <div class="row">
-        <div class="col">
-          <h1 class="subtitle">Contact Me</h1>
-          <hr/>
-          <p>Email</p>
-          <p>Facebook</p>
-          <p>Instagram</p>
-        </div>
-        <div class="col">
-          <h1 class="subtitle">Follow Me</h1>
-          <hr/>
-          <p>Youtube</p>
-          <p>Tiktok</p>
-        </div>
-        <div class="col">
-          <h1 class="subtitle">More from Me</h1>
-          <hr/>
-          <p>About</p>
-          <p>Help</p>
-          <p>QNA</p>
-        </div>
+    <!-- Support Section Start -->
+    <section id="support" class="support-section">
+      <div class="support-overlay"></div>
+
+      <div class="container support-content">
+        <h1 class="support-title">Terima Kasih Telah Berkunjung!</h1>
+
+        <p class="support-description">
+          Kami sangat menghargai kunjungan Anda. Jika ada pertanyaan atau ingin
+          memesan produk kami, jangan ragu untuk menghubungi kami. Kami siap
+          melayani Anda kapan saja.
+        </p>
       </div>
-     </div>
-     <!-- footer end -->
+    </section>
+    <!-- Support Section End -->
+
+    <!-- Footer Start -->
+    <footer class="footer">
+      <div class="container py-5">
+        <div class="row gy-4">
+          <!-- Contact -->
+          <div class="col-md-6 col-lg-4">
+            <h5 class="footer-title">Contact Me</h5>
+            <ul class="footer-list">
+              <li>
+                <i class="bi bi-facebook"></i>
+                <a href="https://www.facebook.com/mimin.aminah.735377" target="_blank">Facebook</a>
+              </li>
+              <li>
+                <i class="bi bi-instagram"></i>
+                <a href="https://www.instagram.com/galilact" target="_blank">Instagram</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Follow -->
+          <div class="col-md-6 col-lg-4">
+            <h5 class="footer-title">Follow Me</h5>
+            <ul class="footer-list">
+              <li>
+                <i class="bi bi-tiktok"></i>
+                <a href="https://www.tiktok.com/@buggazi" target="_blank">TikTok</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="footer-line" />
+
+        <p class="footer-copy text-center">
+          © 2026 <strong>WARUNGKU</strong>. All rights reserved.
+        </p>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <a
+      href="https://wa.me/6281296972344?text=Halo%20saya%20tertarik%20dengan%20produk%20Anda"
+      class="wa-float"
+      target="_blank"
+      aria-label="Chat via WhatsApp"
+    >
+      <i class="bi bi-whatsapp"></i>
+    </a>
+
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"

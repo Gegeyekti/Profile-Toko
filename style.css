@@ -11,43 +11,64 @@ body,
 }
 
 .my-nav {
-  background-color: #000000;
-  min-height: 80px;
-  font-size: 18px;
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background 0.25s ease;
+  will-change: background;
 }
 
-.navbar-brand {
-  font-weight: 800;
-  font-size: 2.5em;
-  letter-spacing: 3px;
+.my-nav .navbar-brand {
+  letter-spacing: 1px;
 }
 
-.title {
-  font-size: 4em;
-  font-weight: 800;
-  letter-spacing: 5px;
-  color: var(--main-color);
+.my-nav .nav-link {
+  color: rgba(255, 255, 255, 0.9);
 }
-.subtitle {
-  font-size: 2em;
-  font-weight: 500;
-  letter-spacing: 3px;
-  color: var(--main-color);
-  line-height: 1;
+.my-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: white;
+  transition: width 0.3s ease;
+}
+.my-nav .nav-link:hover::after {
+  width: 100%;
+}
+.my-nav .nav-link:hover {
+  color: #fff;
 }
 
-.description {
-  font-size: 1.3em;
-  font-weight: 100;
-  letter-spacing: 2px;
-  color: white;
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px);
+    border-radius: 12px;
+  }
 }
+@media (max-width: 576px) {
+  .title {
+    font-size: 2.5em;
+    letter-spacing: 2px;
+  }
 
-.subdescription {
-  font-size: 1em;
-  font-weight: 100;
-  letter-spacing: 2px;
-  color: black;
+  .subtitle {
+    font-size: 1.5em;
+    letter-spacing: 1.5px;
+  }
+
+  .description {
+    font-size: 1.05em;
+    letter-spacing: 1px;
+  }
+
+  .subdescription {
+    font-size: 0.95em;
+    letter-spacing: 1px;
+  }
 }
 
 .mybg {
@@ -56,4 +77,284 @@ body,
   background-repeat: no-repeat;
   background-size: cover;
   min-height: 500px;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("assets/bggunung.jpg") center / cover no-repeat;
+}
+
+.hero-content {
+  max-width: 600px;
+  color: #fff;
+  animation: fadeUp 0.8s ease-out both;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-desc {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* LIGHT ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    padding: 2rem 1rem;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+}
+
+.products {
+  background: #fafafa;
+}
+
+/* Card */
+.product-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.25rem;
+  height: 100%;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Image wrapper */
+.product-img-wrapper {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* kotak */
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+/* Image */
+.product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+  cursor: pointer;
+}
+
+/* Hover zoom dikit */
+.product-card:hover .product-img {
+  transform: scale(1.06);
+}
+
+/* Text */
+.product-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.product-desc {
+  font-size: 0.9rem;
+  color: #666;
+}
+@media (max-width: 576px) {
+  .product-card {
+    padding: 1rem;
+  }
+
+  .product-title {
+    font-size: 1rem;
+  }
+
+  .product-desc {
+    font-size: 0.85rem;
+  }
+}
+
+/* Section */
+.support-section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: url("assets/maps.png") center / cover no-repeat;
+  overflow: hidden;
+}
+
+/* Dark overlay */
+.support-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;
+}
+
+/* Content */
+.support-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 800px;
+  padding: 1.5rem;
+  animation: fadeUp 0.8s ease-out both;
+}
+
+/* Image */
+.support-image {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 1.5rem;
+}
+
+/* Title */
+.support-title {
+  color: #fff;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* Description */
+.support-description {
+  color: #ddd;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 576px) {
+  .support-image {
+    max-height: 220px;
+  }
+
+  .support-description {
+    font-size: 0.95rem;
+  }
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.footer {
+  background: #111;
+  color: #ccc;
+}
+
+.footer-title {
+  color: #fff;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.footer-list i {
+  font-size: 18px;
+  color: #25d366;
+}
+
+.footer-list a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-list a:hover {
+  color: #25d366;
+}
+
+.footer-line {
+  border-color: rgba(255, 255, 255, 0.1);
+  margin: 2rem 0 1rem;
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #777;
+}
+
+@media (max-width: 576px) {
+  .footer {
+    text-align: center;
+  }
+
+  .footer-list li {
+    justify-content: center;
+  }
+}
+
+.wa-float {
+  position: fixed;
+  width: 56px;
+  height: 56px;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  z-index: 999;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.wa-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.6);
+}
+
+@media (max-width: 576px) {
+  .wa-float {
+    width: 52px;
+    height: 52px;
+    font-size: 26px;
+    bottom: 16px;
+    right: 16px;
+  }
 }
